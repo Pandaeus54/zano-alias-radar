@@ -97,7 +97,7 @@ new-alias feed is available after the next snapshot." Exit 0.
 ## 4. Verifikasi live ronde 3: `report`
 
 `alias report` 7 Des 10:29 UTC: `report written:
-data/report.html`, 3.350.692 byte, snapshot 16.594 alias per
+data/report.html`, 3.351.000 byte, snapshot 16.594 alias per
 2026-12-07T10:27:20Z. Exit 0.
 
 Pemeriksaan isi file:
@@ -151,7 +151,7 @@ jujur; report memilih normalisasi, CLI memilih strict.
 - `wordlist.txt` - 652 kata kurasi (juga di dalam package)
 - `data/snapshot.json` - snapshot penuh 7 Des 10:27 UTC (16.594)
 - `data/history.jsonl` - 1 entri (baseline)
-- `data/report.html` - laporan statis (3.350.692 byte)
+- `data/report.html` - laporan statis (3.351.000 byte)
 - `tests/test_alias_radar.py` - 58 unit test
 - `README.md`, `CHANGELOG.md`, `LICENSE` (MIT, SPDX literal),
   `pyproject.toml`

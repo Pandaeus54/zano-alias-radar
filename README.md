@@ -4,7 +4,7 @@ Availability, scoring and a new-alias feed for Zano aliases, from
 public data only. Read-only: no wallet, no sign-in, no alias
 registration, no purchase.
 
-This is the fourth Zano Quest Ecosystem Contribution tool in this
+This is the fifth Zano Quest Ecosystem Contribution tool in this
 series (after the fUSD Watch, the fUSD Reserve Verifier, the
 Price-Feed & Oracle Consistency Monitor, and the Chain Health &
 Fork-Readiness Monitor). Aliases are Zano's human-readable names for
@@ -18,7 +18,7 @@ tool fills that gap.
 
 - `alias check <name>` - checks one name live: AVAILABLE or TAKEN
   (exact match, case-insensitive), a 0-100 score with a breakdown,
-  near-miss names, and rule warnings. One search call, no snapshot.
+  near-miss names, and rule warnings. One search (paginated as needed), no snapshot.
 - `alias snapshot` - fetches the full alias list (about 830 calls,
   page size 20, 4 parallel workers, about 10-15 minutes) and stores
   `data/snapshot.json`, appending a diff to `data/history.jsonl`.
